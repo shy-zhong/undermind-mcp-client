@@ -1,0 +1,13 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/shy-zhong/undermind-mcp-client@main/client.json",
+  "client_name": "Doubao Desktop Agent",
+  "client_uri": "https://github.com/shy-zhong/undermind-mcp-client",
+  "redirect_uris": [
+    "http://localhost:1455/auth/callback",
+    "http://127.0.0.1:1455/auth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp"
+}
